@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Header from "../components/Header";
-import SearchBar from "../components/searchBar";
+import SearchBar from "../components/SearchBar";
 import PlayerTable from "../components/PlayerTable";
 import Pagination from "../components/Pagination";
 
