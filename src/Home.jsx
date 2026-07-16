@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Header from "../components/Header";
-import SearchBar from "../components/SearchBar";
+import SearchBar from "../components/searchbar";
 import PlayerTable from "../components/PlayerTable";
 import Pagination from "../components/Pagination";
 
@@ -42,6 +42,7 @@ function Home() {
       <Header />
       <p>Total Players: {players.length}</p>
 <p>Filtered Players: {filteredPlayers.length}</p>
+
 
       <SearchBar
         search={search}
