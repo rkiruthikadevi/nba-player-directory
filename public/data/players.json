@@ -1,0 +1,5584 @@
+[
+  {
+    "playerId": 1,
+    "name": "Caleb Wilson",
+    "team": "Suns",
+    "position": "SG",
+    "height": "6'1\"",
+    "weight": 185,
+    "country": "Australia",
+    "careerStats": {
+      "points": 20.6,
+      "rebounds": 8.5,
+      "assists": 2.6
+    },
+    "seasonStats": {
+      "points": 22.1,
+      "rebounds": 13.0,
+      "assists": 5.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player1",
+      "instagram": "player1"
+    }
+  },
+  {
+    "playerId": 2,
+    "name": "Mason Davis",
+    "team": "Lakers",
+    "position": "SF",
+    "height": "7'5\"",
+    "weight": 267,
+    "country": "USA",
+    "careerStats": {
+      "points": 22.3,
+      "rebounds": 11.8,
+      "assists": 5.8
+    },
+    "seasonStats": {
+      "points": 7.9,
+      "rebounds": 12.7,
+      "assists": 7.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player2",
+      "instagram": "player2"
+    }
+  },
+  {
+    "playerId": 3,
+    "name": "Cameron Scott",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'3\"",
+    "weight": 195,
+    "country": "Canada",
+    "careerStats": {
+      "points": 7.2,
+      "rebounds": 9.9,
+      "assists": 9.3
+    },
+    "seasonStats": {
+      "points": 26.5,
+      "rebounds": 10.2,
+      "assists": 11.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player3",
+      "instagram": "player3"
+    }
+  },
+  {
+    "playerId": 4,
+    "name": "Isaiah Thomas",
+    "team": "Suns",
+    "position": "PF",
+    "height": "6'8\"",
+    "weight": 233,
+    "country": "Spain",
+    "careerStats": {
+      "points": 9.7,
+      "rebounds": 2.2,
+      "assists": 4.3
+    },
+    "seasonStats": {
+      "points": 12.8,
+      "rebounds": 11.1,
+      "assists": 7.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player4",
+      "instagram": "player4"
+    }
+  },
+  {
+    "playerId": 5,
+    "name": "Kai Thomas",
+    "team": "Knicks",
+    "position": "PG",
+    "height": "7'3\"",
+    "weight": 245,
+    "country": "France",
+    "careerStats": {
+      "points": 19.9,
+      "rebounds": 6.6,
+      "assists": 9.3
+    },
+    "seasonStats": {
+      "points": 25.8,
+      "rebounds": 7.6,
+      "assists": 4.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player5",
+      "instagram": "player5"
+    }
+  },
+  {
+    "playerId": 6,
+    "name": "Noah White",
+    "team": "Celtics",
+    "position": "SF",
+    "height": "6'8\"",
+    "weight": 253,
+    "country": "Spain",
+    "careerStats": {
+      "points": 22.2,
+      "rebounds": 3.1,
+      "assists": 8.9
+    },
+    "seasonStats": {
+      "points": 19.9,
+      "rebounds": 10.9,
+      "assists": 1.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player6",
+      "instagram": "player6"
+    }
+  },
+  {
+    "playerId": 7,
+    "name": "Kai Jackson",
+    "team": "Mavericks",
+    "position": "PG",
+    "height": "7'4\"",
+    "weight": 232,
+    "country": "Spain",
+    "careerStats": {
+      "points": 8.3,
+      "rebounds": 4.9,
+      "assists": 7.8
+    },
+    "seasonStats": {
+      "points": 6.5,
+      "rebounds": 13.1,
+      "assists": 7.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player7",
+      "instagram": "player7"
+    }
+  },
+  {
+    "playerId": 8,
+    "name": "Noah Davis",
+    "team": "Bucks",
+    "position": "SF",
+    "height": "7'0\"",
+    "weight": 186,
+    "country": "Canada",
+    "careerStats": {
+      "points": 17.6,
+      "rebounds": 8.6,
+      "assists": 5.9
+    },
+    "seasonStats": {
+      "points": 21.0,
+      "rebounds": 3.1,
+      "assists": 5.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player8",
+      "instagram": "player8"
+    }
+  },
+  {
+    "playerId": 9,
+    "name": "Caleb Davis",
+    "team": "Warriors",
+    "position": "C",
+    "height": "7'4\"",
+    "weight": 233,
+    "country": "France",
+    "careerStats": {
+      "points": 10.1,
+      "rebounds": 10.8,
+      "assists": 8.6
+    },
+    "seasonStats": {
+      "points": 28.3,
+      "rebounds": 4.1,
+      "assists": 8.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player9",
+      "instagram": "player9"
+    }
+  },
+  {
+    "playerId": 10,
+    "name": "Darius Miller",
+    "team": "Bulls",
+    "position": "PG",
+    "height": "7'11\"",
+    "weight": 184,
+    "country": "Spain",
+    "careerStats": {
+      "points": 11.4,
+      "rebounds": 3.3,
+      "assists": 5.2
+    },
+    "seasonStats": {
+      "points": 28.8,
+      "rebounds": 13.7,
+      "assists": 3.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player10",
+      "instagram": "player10"
+    }
+  },
+  {
+    "playerId": 11,
+    "name": "Caleb White",
+    "team": "Mavericks",
+    "position": "C",
+    "height": "7'9\"",
+    "weight": 234,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 11.5,
+      "rebounds": 3.4,
+      "assists": 9.9
+    },
+    "seasonStats": {
+      "points": 14.2,
+      "rebounds": 6.4,
+      "assists": 4.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player11",
+      "instagram": "player11"
+    }
+  },
+  {
+    "playerId": 12,
+    "name": "Owen Green",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'11\"",
+    "weight": 179,
+    "country": "Canada",
+    "careerStats": {
+      "points": 10.3,
+      "rebounds": 3.2,
+      "assists": 5.1
+    },
+    "seasonStats": {
+      "points": 15.8,
+      "rebounds": 5.0,
+      "assists": 1.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player12",
+      "instagram": "player12"
+    }
+  },
+  {
+    "playerId": 13,
+    "name": "Cameron King",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "7'3\"",
+    "weight": 186,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 15.8,
+      "rebounds": 2.8,
+      "assists": 6.9
+    },
+    "seasonStats": {
+      "points": 26.0,
+      "rebounds": 9.4,
+      "assists": 6.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player13",
+      "instagram": "player13"
+    }
+  },
+  {
+    "playerId": 14,
+    "name": "Zion Smith",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "6'7\"",
+    "weight": 236,
+    "country": "Spain",
+    "careerStats": {
+      "points": 24.3,
+      "rebounds": 2.7,
+      "assists": 4.8
+    },
+    "seasonStats": {
+      "points": 8.3,
+      "rebounds": 2.5,
+      "assists": 8.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player14",
+      "instagram": "player14"
+    }
+  },
+  {
+    "playerId": 15,
+    "name": "Darius Johnson",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "6'5\"",
+    "weight": 194,
+    "country": "France",
+    "careerStats": {
+      "points": 7.7,
+      "rebounds": 5.9,
+      "assists": 3.9
+    },
+    "seasonStats": {
+      "points": 9.2,
+      "rebounds": 6.4,
+      "assists": 2.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player15",
+      "instagram": "player15"
+    }
+  },
+  {
+    "playerId": 16,
+    "name": "Julian Smith",
+    "team": "Celtics",
+    "position": "C",
+    "height": "7'8\"",
+    "weight": 255,
+    "country": "France",
+    "careerStats": {
+      "points": 14.3,
+      "rebounds": 8.5,
+      "assists": 8.1
+    },
+    "seasonStats": {
+      "points": 19.8,
+      "rebounds": 4.9,
+      "assists": 1.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player16",
+      "instagram": "player16"
+    }
+  },
+  {
+    "playerId": 17,
+    "name": "Logan Harris",
+    "team": "Celtics",
+    "position": "SF",
+    "height": "6'8\"",
+    "weight": 203,
+    "country": "France",
+    "careerStats": {
+      "points": 20.4,
+      "rebounds": 5.5,
+      "assists": 7.3
+    },
+    "seasonStats": {
+      "points": 26.8,
+      "rebounds": 5.7,
+      "assists": 4.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player17",
+      "instagram": "player17"
+    }
+  },
+  {
+    "playerId": 18,
+    "name": "Mason Young",
+    "team": "Bucks",
+    "position": "PG",
+    "height": "6'10\"",
+    "weight": 207,
+    "country": "USA",
+    "careerStats": {
+      "points": 20.6,
+      "rebounds": 2.5,
+      "assists": 4.7
+    },
+    "seasonStats": {
+      "points": 8.9,
+      "rebounds": 4.6,
+      "assists": 5.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player18",
+      "instagram": "player18"
+    }
+  },
+  {
+    "playerId": 19,
+    "name": "Caleb Young",
+    "team": "Mavericks",
+    "position": "PF",
+    "height": "6'5\"",
+    "weight": 229,
+    "country": "France",
+    "careerStats": {
+      "points": 18.5,
+      "rebounds": 9.1,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 18.8,
+      "rebounds": 3.0,
+      "assists": 6.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player19",
+      "instagram": "player19"
+    }
+  },
+  {
+    "playerId": 20,
+    "name": "Logan Harris",
+    "team": "Celtics",
+    "position": "PG",
+    "height": "7'11\"",
+    "weight": 257,
+    "country": "USA",
+    "careerStats": {
+      "points": 22.9,
+      "rebounds": 3.0,
+      "assists": 8.2
+    },
+    "seasonStats": {
+      "points": 25.9,
+      "rebounds": 8.2,
+      "assists": 10.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player20",
+      "instagram": "player20"
+    }
+  },
+  {
+    "playerId": 21,
+    "name": "Isaiah Scott",
+    "team": "Suns",
+    "position": "SF",
+    "height": "6'5\"",
+    "weight": 219,
+    "country": "Spain",
+    "careerStats": {
+      "points": 10.9,
+      "rebounds": 11.1,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 24.9,
+      "rebounds": 8.1,
+      "assists": 3.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player21",
+      "instagram": "player21"
+    }
+  },
+  {
+    "playerId": 22,
+    "name": "Caleb Thompson",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'11\"",
+    "weight": 178,
+    "country": "USA",
+    "careerStats": {
+      "points": 8.1,
+      "rebounds": 8.5,
+      "assists": 6.4
+    },
+    "seasonStats": {
+      "points": 29.9,
+      "rebounds": 6.1,
+      "assists": 3.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player22",
+      "instagram": "player22"
+    }
+  },
+  {
+    "playerId": 23,
+    "name": "Jalen Davis",
+    "team": "Bucks",
+    "position": "PF",
+    "height": "6'6\"",
+    "weight": 180,
+    "country": "France",
+    "careerStats": {
+      "points": 8.7,
+      "rebounds": 5.1,
+      "assists": 1.3
+    },
+    "seasonStats": {
+      "points": 16.1,
+      "rebounds": 6.3,
+      "assists": 2.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player23",
+      "instagram": "player23"
+    }
+  },
+  {
+    "playerId": 24,
+    "name": "Tyrese Young",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "6'11\"",
+    "weight": 248,
+    "country": "France",
+    "careerStats": {
+      "points": 22.3,
+      "rebounds": 7.5,
+      "assists": 5.4
+    },
+    "seasonStats": {
+      "points": 9.2,
+      "rebounds": 10.7,
+      "assists": 10.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player24",
+      "instagram": "player24"
+    }
+  },
+  {
+    "playerId": 25,
+    "name": "Darius Hill",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "6'10\"",
+    "weight": 234,
+    "country": "Spain",
+    "careerStats": {
+      "points": 18.8,
+      "rebounds": 11.7,
+      "assists": 3.6
+    },
+    "seasonStats": {
+      "points": 30.0,
+      "rebounds": 8.8,
+      "assists": 1.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player25",
+      "instagram": "player25"
+    }
+  },
+  {
+    "playerId": 26,
+    "name": "Isaiah Scott",
+    "team": "Heat",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 267,
+    "country": "USA",
+    "careerStats": {
+      "points": 16.6,
+      "rebounds": 2.9,
+      "assists": 6.1
+    },
+    "seasonStats": {
+      "points": 30.0,
+      "rebounds": 5.3,
+      "assists": 8.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player26",
+      "instagram": "player26"
+    }
+  },
+  {
+    "playerId": 27,
+    "name": "Zion Martin",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 192,
+    "country": "Spain",
+    "careerStats": {
+      "points": 6.5,
+      "rebounds": 9.5,
+      "assists": 2.5
+    },
+    "seasonStats": {
+      "points": 13.6,
+      "rebounds": 7.9,
+      "assists": 6.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player27",
+      "instagram": "player27"
+    }
+  },
+  {
+    "playerId": 28,
+    "name": "Logan Thomas",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'0\"",
+    "weight": 234,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 26.2,
+      "rebounds": 6.9,
+      "assists": 9.1
+    },
+    "seasonStats": {
+      "points": 10.8,
+      "rebounds": 7.7,
+      "assists": 3.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player28",
+      "instagram": "player28"
+    }
+  },
+  {
+    "playerId": 29,
+    "name": "Noah Smith",
+    "team": "Suns",
+    "position": "PF",
+    "height": "7'10\"",
+    "weight": 272,
+    "country": "USA",
+    "careerStats": {
+      "points": 7.2,
+      "rebounds": 10.4,
+      "assists": 3.1
+    },
+    "seasonStats": {
+      "points": 12.2,
+      "rebounds": 5.9,
+      "assists": 6.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player29",
+      "instagram": "player29"
+    }
+  },
+  {
+    "playerId": 30,
+    "name": "Tyrese Taylor",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'9\"",
+    "weight": 181,
+    "country": "Spain",
+    "careerStats": {
+      "points": 23.3,
+      "rebounds": 7.8,
+      "assists": 2.7
+    },
+    "seasonStats": {
+      "points": 11.2,
+      "rebounds": 13.0,
+      "assists": 2.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player30",
+      "instagram": "player30"
+    }
+  },
+  {
+    "playerId": 31,
+    "name": "Noah Davis",
+    "team": "Bucks",
+    "position": "SF",
+    "height": "7'3\"",
+    "weight": 221,
+    "country": "USA",
+    "careerStats": {
+      "points": 16.4,
+      "rebounds": 2.4,
+      "assists": 2.8
+    },
+    "seasonStats": {
+      "points": 23.8,
+      "rebounds": 7.4,
+      "assists": 5.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player31",
+      "instagram": "player31"
+    }
+  },
+  {
+    "playerId": 32,
+    "name": "Jalen Johnson",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'5\"",
+    "weight": 252,
+    "country": "Canada",
+    "careerStats": {
+      "points": 5.1,
+      "rebounds": 6.2,
+      "assists": 4.7
+    },
+    "seasonStats": {
+      "points": 24.5,
+      "rebounds": 9.9,
+      "assists": 5.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player32",
+      "instagram": "player32"
+    }
+  },
+  {
+    "playerId": 33,
+    "name": "Darius Moore",
+    "team": "Nuggets",
+    "position": "SF",
+    "height": "6'10\"",
+    "weight": 214,
+    "country": "Australia",
+    "careerStats": {
+      "points": 9.5,
+      "rebounds": 7.2,
+      "assists": 8.8
+    },
+    "seasonStats": {
+      "points": 26.9,
+      "rebounds": 2.4,
+      "assists": 10.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player33",
+      "instagram": "player33"
+    }
+  },
+  {
+    "playerId": 34,
+    "name": "Julian Young",
+    "team": "Celtics",
+    "position": "C",
+    "height": "7'7\"",
+    "weight": 262,
+    "country": "France",
+    "careerStats": {
+      "points": 20.7,
+      "rebounds": 2.0,
+      "assists": 9.9
+    },
+    "seasonStats": {
+      "points": 13.1,
+      "rebounds": 10.4,
+      "assists": 8.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player34",
+      "instagram": "player34"
+    }
+  },
+  {
+    "playerId": 35,
+    "name": "Lucas Smith",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "6'0\"",
+    "weight": 194,
+    "country": "Australia",
+    "careerStats": {
+      "points": 15.2,
+      "rebounds": 6.0,
+      "assists": 9.6
+    },
+    "seasonStats": {
+      "points": 24.2,
+      "rebounds": 11.4,
+      "assists": 9.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player35",
+      "instagram": "player35"
+    }
+  },
+  {
+    "playerId": 36,
+    "name": "Darius Moore",
+    "team": "Lakers",
+    "position": "SG",
+    "height": "7'11\"",
+    "weight": 187,
+    "country": "Spain",
+    "careerStats": {
+      "points": 18.7,
+      "rebounds": 5.6,
+      "assists": 8.0
+    },
+    "seasonStats": {
+      "points": 18.4,
+      "rebounds": 10.7,
+      "assists": 7.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player36",
+      "instagram": "player36"
+    }
+  },
+  {
+    "playerId": 37,
+    "name": "Jalen Davis",
+    "team": "Knicks",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 204,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 16.5,
+      "rebounds": 3.0,
+      "assists": 9.3
+    },
+    "seasonStats": {
+      "points": 24.2,
+      "rebounds": 6.3,
+      "assists": 1.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player37",
+      "instagram": "player37"
+    }
+  },
+  {
+    "playerId": 38,
+    "name": "Kai Miller",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "7'3\"",
+    "weight": 177,
+    "country": "Australia",
+    "careerStats": {
+      "points": 8.9,
+      "rebounds": 6.3,
+      "assists": 4.0
+    },
+    "seasonStats": {
+      "points": 20.4,
+      "rebounds": 2.4,
+      "assists": 2.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player38",
+      "instagram": "player38"
+    }
+  },
+  {
+    "playerId": 39,
+    "name": "Lucas Young",
+    "team": "Lakers",
+    "position": "SF",
+    "height": "7'11\"",
+    "weight": 217,
+    "country": "Canada",
+    "careerStats": {
+      "points": 7.0,
+      "rebounds": 2.3,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 5.8,
+      "rebounds": 6.9,
+      "assists": 10.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player39",
+      "instagram": "player39"
+    }
+  },
+  {
+    "playerId": 40,
+    "name": "Isaiah King",
+    "team": "Suns",
+    "position": "SF",
+    "height": "7'8\"",
+    "weight": 278,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 21.9,
+      "rebounds": 7.5,
+      "assists": 8.0
+    },
+    "seasonStats": {
+      "points": 11.0,
+      "rebounds": 3.0,
+      "assists": 7.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player40",
+      "instagram": "player40"
+    }
+  },
+  {
+    "playerId": 41,
+    "name": "Julian Martin",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "7'10\"",
+    "weight": 229,
+    "country": "USA",
+    "careerStats": {
+      "points": 12.0,
+      "rebounds": 4.1,
+      "assists": 4.5
+    },
+    "seasonStats": {
+      "points": 25.2,
+      "rebounds": 9.8,
+      "assists": 11.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player41",
+      "instagram": "player41"
+    }
+  },
+  {
+    "playerId": 42,
+    "name": "Julian King",
+    "team": "Mavericks",
+    "position": "C",
+    "height": "6'3\"",
+    "weight": 231,
+    "country": "Australia",
+    "careerStats": {
+      "points": 26.1,
+      "rebounds": 11.7,
+      "assists": 5.3
+    },
+    "seasonStats": {
+      "points": 26.0,
+      "rebounds": 13.2,
+      "assists": 9.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player42",
+      "instagram": "player42"
+    }
+  },
+  {
+    "playerId": 43,
+    "name": "Kai Taylor",
+    "team": "Heat",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 240,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 9.9,
+      "rebounds": 11.1,
+      "assists": 2.1
+    },
+    "seasonStats": {
+      "points": 12.2,
+      "rebounds": 7.7,
+      "assists": 10.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player43",
+      "instagram": "player43"
+    }
+  },
+  {
+    "playerId": 44,
+    "name": "Aiden Hill",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 188,
+    "country": "France",
+    "careerStats": {
+      "points": 22.4,
+      "rebounds": 11.7,
+      "assists": 7.1
+    },
+    "seasonStats": {
+      "points": 21.2,
+      "rebounds": 4.2,
+      "assists": 6.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player44",
+      "instagram": "player44"
+    }
+  },
+  {
+    "playerId": 45,
+    "name": "Jalen Moore",
+    "team": "Bulls",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 204,
+    "country": "Spain",
+    "careerStats": {
+      "points": 27.8,
+      "rebounds": 4.6,
+      "assists": 9.1
+    },
+    "seasonStats": {
+      "points": 20.9,
+      "rebounds": 9.0,
+      "assists": 8.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player45",
+      "instagram": "player45"
+    }
+  },
+  {
+    "playerId": 46,
+    "name": "Noah Harris",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 235,
+    "country": "Australia",
+    "careerStats": {
+      "points": 14.3,
+      "rebounds": 9.6,
+      "assists": 6.8
+    },
+    "seasonStats": {
+      "points": 11.5,
+      "rebounds": 3.1,
+      "assists": 9.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player46",
+      "instagram": "player46"
+    }
+  },
+  {
+    "playerId": 47,
+    "name": "Cameron Jackson",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'9\"",
+    "weight": 263,
+    "country": "Canada",
+    "careerStats": {
+      "points": 7.1,
+      "rebounds": 3.0,
+      "assists": 8.2
+    },
+    "seasonStats": {
+      "points": 22.6,
+      "rebounds": 2.2,
+      "assists": 6.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player47",
+      "instagram": "player47"
+    }
+  },
+  {
+    "playerId": 48,
+    "name": "Tyrese Hill",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "6'7\"",
+    "weight": 262,
+    "country": "Spain",
+    "careerStats": {
+      "points": 15.7,
+      "rebounds": 5.3,
+      "assists": 9.3
+    },
+    "seasonStats": {
+      "points": 20.0,
+      "rebounds": 11.7,
+      "assists": 2.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player48",
+      "instagram": "player48"
+    }
+  },
+  {
+    "playerId": 49,
+    "name": "Tyrese Brown",
+    "team": "Nuggets",
+    "position": "PF",
+    "height": "7'10\"",
+    "weight": 258,
+    "country": "Australia",
+    "careerStats": {
+      "points": 10.5,
+      "rebounds": 10.3,
+      "assists": 4.8
+    },
+    "seasonStats": {
+      "points": 28.4,
+      "rebounds": 10.7,
+      "assists": 6.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player49",
+      "instagram": "player49"
+    }
+  },
+  {
+    "playerId": 50,
+    "name": "Lucas Johnson",
+    "team": "Nuggets",
+    "position": "PF",
+    "height": "6'8\"",
+    "weight": 179,
+    "country": "USA",
+    "careerStats": {
+      "points": 18.0,
+      "rebounds": 11.5,
+      "assists": 8.2
+    },
+    "seasonStats": {
+      "points": 23.0,
+      "rebounds": 10.2,
+      "assists": 10.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player50",
+      "instagram": "player50"
+    }
+  },
+  {
+    "playerId": 51,
+    "name": "Caleb Taylor",
+    "team": "Bucks",
+    "position": "SF",
+    "height": "7'2\"",
+    "weight": 230,
+    "country": "Spain",
+    "careerStats": {
+      "points": 17.8,
+      "rebounds": 8.9,
+      "assists": 1.2
+    },
+    "seasonStats": {
+      "points": 19.5,
+      "rebounds": 2.0,
+      "assists": 6.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player51",
+      "instagram": "player51"
+    }
+  },
+  {
+    "playerId": 52,
+    "name": "Caleb Johnson",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "7'9\"",
+    "weight": 242,
+    "country": "Canada",
+    "careerStats": {
+      "points": 7.4,
+      "rebounds": 4.4,
+      "assists": 5.7
+    },
+    "seasonStats": {
+      "points": 24.4,
+      "rebounds": 6.8,
+      "assists": 6.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player52",
+      "instagram": "player52"
+    }
+  },
+  {
+    "playerId": 53,
+    "name": "Owen Martin",
+    "team": "Celtics",
+    "position": "PF",
+    "height": "7'9\"",
+    "weight": 182,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 27.2,
+      "rebounds": 5.4,
+      "assists": 8.0
+    },
+    "seasonStats": {
+      "points": 22.4,
+      "rebounds": 5.1,
+      "assists": 8.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player53",
+      "instagram": "player53"
+    }
+  },
+  {
+    "playerId": 54,
+    "name": "Cameron Thompson",
+    "team": "Bucks",
+    "position": "SF",
+    "height": "6'5\"",
+    "weight": 239,
+    "country": "USA",
+    "careerStats": {
+      "points": 21.1,
+      "rebounds": 4.6,
+      "assists": 2.9
+    },
+    "seasonStats": {
+      "points": 25.1,
+      "rebounds": 5.2,
+      "assists": 4.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player54",
+      "instagram": "player54"
+    }
+  },
+  {
+    "playerId": 55,
+    "name": "Mason Wilson",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'8\"",
+    "weight": 222,
+    "country": "Australia",
+    "careerStats": {
+      "points": 10.3,
+      "rebounds": 5.4,
+      "assists": 1.8
+    },
+    "seasonStats": {
+      "points": 25.8,
+      "rebounds": 5.0,
+      "assists": 8.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player55",
+      "instagram": "player55"
+    }
+  },
+  {
+    "playerId": 56,
+    "name": "Kai Smith",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "7'11\"",
+    "weight": 279,
+    "country": "Australia",
+    "careerStats": {
+      "points": 25.0,
+      "rebounds": 6.9,
+      "assists": 9.2
+    },
+    "seasonStats": {
+      "points": 21.9,
+      "rebounds": 7.6,
+      "assists": 3.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player56",
+      "instagram": "player56"
+    }
+  },
+  {
+    "playerId": 57,
+    "name": "Jayden Scott",
+    "team": "Nuggets",
+    "position": "PF",
+    "height": "7'8\"",
+    "weight": 254,
+    "country": "Spain",
+    "careerStats": {
+      "points": 19.0,
+      "rebounds": 6.0,
+      "assists": 6.9
+    },
+    "seasonStats": {
+      "points": 21.1,
+      "rebounds": 13.7,
+      "assists": 8.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player57",
+      "instagram": "player57"
+    }
+  },
+  {
+    "playerId": 58,
+    "name": "Julian Harris",
+    "team": "Lakers",
+    "position": "SG",
+    "height": "6'3\"",
+    "weight": 180,
+    "country": "Spain",
+    "careerStats": {
+      "points": 6.1,
+      "rebounds": 10.2,
+      "assists": 7.1
+    },
+    "seasonStats": {
+      "points": 29.4,
+      "rebounds": 9.3,
+      "assists": 7.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player58",
+      "instagram": "player58"
+    }
+  },
+  {
+    "playerId": 59,
+    "name": "Mason Jackson",
+    "team": "Bulls",
+    "position": "PG",
+    "height": "7'10\"",
+    "weight": 276,
+    "country": "Spain",
+    "careerStats": {
+      "points": 19.6,
+      "rebounds": 8.0,
+      "assists": 6.2
+    },
+    "seasonStats": {
+      "points": 8.4,
+      "rebounds": 5.6,
+      "assists": 2.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player59",
+      "instagram": "player59"
+    }
+  },
+  {
+    "playerId": 60,
+    "name": "Darius Scott",
+    "team": "Warriors",
+    "position": "SF",
+    "height": "6'3\"",
+    "weight": 228,
+    "country": "Canada",
+    "careerStats": {
+      "points": 15.0,
+      "rebounds": 10.7,
+      "assists": 8.0
+    },
+    "seasonStats": {
+      "points": 17.7,
+      "rebounds": 7.8,
+      "assists": 7.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player60",
+      "instagram": "player60"
+    }
+  },
+  {
+    "playerId": 61,
+    "name": "Ethan Wilson",
+    "team": "Bulls",
+    "position": "PF",
+    "height": "6'6\"",
+    "weight": 189,
+    "country": "Australia",
+    "careerStats": {
+      "points": 23.3,
+      "rebounds": 5.5,
+      "assists": 8.4
+    },
+    "seasonStats": {
+      "points": 13.2,
+      "rebounds": 2.2,
+      "assists": 4.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player61",
+      "instagram": "player61"
+    }
+  },
+  {
+    "playerId": 62,
+    "name": "Julian Moore",
+    "team": "Mavericks",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 267,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 6.5,
+      "rebounds": 6.0,
+      "assists": 3.4
+    },
+    "seasonStats": {
+      "points": 22.8,
+      "rebounds": 7.1,
+      "assists": 10.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player62",
+      "instagram": "player62"
+    }
+  },
+  {
+    "playerId": 63,
+    "name": "Zion Thomas",
+    "team": "Bucks",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 209,
+    "country": "Spain",
+    "careerStats": {
+      "points": 13.5,
+      "rebounds": 10.8,
+      "assists": 1.7
+    },
+    "seasonStats": {
+      "points": 12.7,
+      "rebounds": 7.9,
+      "assists": 9.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player63",
+      "instagram": "player63"
+    }
+  },
+  {
+    "playerId": 64,
+    "name": "Zion Thomas",
+    "team": "Nuggets",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 232,
+    "country": "Spain",
+    "careerStats": {
+      "points": 17.7,
+      "rebounds": 6.0,
+      "assists": 5.1
+    },
+    "seasonStats": {
+      "points": 23.1,
+      "rebounds": 6.0,
+      "assists": 10.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player64",
+      "instagram": "player64"
+    }
+  },
+  {
+    "playerId": 65,
+    "name": "Elijah Brown",
+    "team": "Warriors",
+    "position": "SF",
+    "height": "7'4\"",
+    "weight": 220,
+    "country": "Spain",
+    "careerStats": {
+      "points": 21.0,
+      "rebounds": 3.7,
+      "assists": 9.9
+    },
+    "seasonStats": {
+      "points": 10.5,
+      "rebounds": 8.6,
+      "assists": 7.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player65",
+      "instagram": "player65"
+    }
+  },
+  {
+    "playerId": 66,
+    "name": "James Brown",
+    "team": "Warriors",
+    "position": "C",
+    "height": "6'5\"",
+    "weight": 264,
+    "country": "France",
+    "careerStats": {
+      "points": 14.8,
+      "rebounds": 10.8,
+      "assists": 3.0
+    },
+    "seasonStats": {
+      "points": 15.2,
+      "rebounds": 13.8,
+      "assists": 7.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player66",
+      "instagram": "player66"
+    }
+  },
+  {
+    "playerId": 67,
+    "name": "Jalen Brown",
+    "team": "Nuggets",
+    "position": "SG",
+    "height": "7'4\"",
+    "weight": 280,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 19.0,
+      "rebounds": 9.5,
+      "assists": 5.4
+    },
+    "seasonStats": {
+      "points": 8.8,
+      "rebounds": 9.8,
+      "assists": 9.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player67",
+      "instagram": "player67"
+    }
+  },
+  {
+    "playerId": 68,
+    "name": "Julian Scott",
+    "team": "Nuggets",
+    "position": "PG",
+    "height": "6'1\"",
+    "weight": 245,
+    "country": "USA",
+    "careerStats": {
+      "points": 10.2,
+      "rebounds": 4.8,
+      "assists": 4.6
+    },
+    "seasonStats": {
+      "points": 16.5,
+      "rebounds": 6.4,
+      "assists": 5.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player68",
+      "instagram": "player68"
+    }
+  },
+  {
+    "playerId": 69,
+    "name": "Jalen Smith",
+    "team": "Heat",
+    "position": "SF",
+    "height": "6'3\"",
+    "weight": 251,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 6.6,
+      "rebounds": 3.2,
+      "assists": 1.0
+    },
+    "seasonStats": {
+      "points": 6.7,
+      "rebounds": 8.3,
+      "assists": 8.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player69",
+      "instagram": "player69"
+    }
+  },
+  {
+    "playerId": 70,
+    "name": "Elijah Thompson",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "6'10\"",
+    "weight": 213,
+    "country": "USA",
+    "careerStats": {
+      "points": 27.7,
+      "rebounds": 5.1,
+      "assists": 6.5
+    },
+    "seasonStats": {
+      "points": 22.8,
+      "rebounds": 12.8,
+      "assists": 6.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player70",
+      "instagram": "player70"
+    }
+  },
+  {
+    "playerId": 71,
+    "name": "Liam Johnson",
+    "team": "Nuggets",
+    "position": "SF",
+    "height": "7'3\"",
+    "weight": 249,
+    "country": "Canada",
+    "careerStats": {
+      "points": 12.9,
+      "rebounds": 2.3,
+      "assists": 3.7
+    },
+    "seasonStats": {
+      "points": 15.5,
+      "rebounds": 8.9,
+      "assists": 10.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player71",
+      "instagram": "player71"
+    }
+  },
+  {
+    "playerId": 72,
+    "name": "James King",
+    "team": "Heat",
+    "position": "C",
+    "height": "6'3\"",
+    "weight": 194,
+    "country": "Canada",
+    "careerStats": {
+      "points": 13.2,
+      "rebounds": 6.9,
+      "assists": 7.7
+    },
+    "seasonStats": {
+      "points": 26.1,
+      "rebounds": 3.4,
+      "assists": 1.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player72",
+      "instagram": "player72"
+    }
+  },
+  {
+    "playerId": 73,
+    "name": "Darius Brown",
+    "team": "Heat",
+    "position": "PG",
+    "height": "7'5\"",
+    "weight": 268,
+    "country": "Spain",
+    "careerStats": {
+      "points": 12.1,
+      "rebounds": 4.2,
+      "assists": 5.9
+    },
+    "seasonStats": {
+      "points": 27.4,
+      "rebounds": 2.1,
+      "assists": 8.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player73",
+      "instagram": "player73"
+    }
+  },
+  {
+    "playerId": 74,
+    "name": "Cameron Moore",
+    "team": "Suns",
+    "position": "SF",
+    "height": "7'1\"",
+    "weight": 224,
+    "country": "France",
+    "careerStats": {
+      "points": 15.9,
+      "rebounds": 6.8,
+      "assists": 6.9
+    },
+    "seasonStats": {
+      "points": 26.3,
+      "rebounds": 2.7,
+      "assists": 2.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player74",
+      "instagram": "player74"
+    }
+  },
+  {
+    "playerId": 75,
+    "name": "Kai White",
+    "team": "Suns",
+    "position": "SF",
+    "height": "7'10\"",
+    "weight": 273,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 5.8,
+      "rebounds": 6.3,
+      "assists": 7.1
+    },
+    "seasonStats": {
+      "points": 13.5,
+      "rebounds": 10.8,
+      "assists": 2.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player75",
+      "instagram": "player75"
+    }
+  },
+  {
+    "playerId": 76,
+    "name": "Aiden Green",
+    "team": "Heat",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 189,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 5.2,
+      "rebounds": 7.0,
+      "assists": 9.7
+    },
+    "seasonStats": {
+      "points": 26.7,
+      "rebounds": 7.7,
+      "assists": 7.7
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player76",
+      "instagram": "player76"
+    }
+  },
+  {
+    "playerId": 77,
+    "name": "Ethan Thomas",
+    "team": "Celtics",
+    "position": "PG",
+    "height": "6'0\"",
+    "weight": 279,
+    "country": "France",
+    "careerStats": {
+      "points": 22.8,
+      "rebounds": 8.4,
+      "assists": 2.3
+    },
+    "seasonStats": {
+      "points": 12.2,
+      "rebounds": 11.3,
+      "assists": 8.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player77",
+      "instagram": "player77"
+    }
+  },
+  {
+    "playerId": 78,
+    "name": "Cameron Wilson",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "7'4\"",
+    "weight": 202,
+    "country": "France",
+    "careerStats": {
+      "points": 15.6,
+      "rebounds": 8.9,
+      "assists": 1.2
+    },
+    "seasonStats": {
+      "points": 28.5,
+      "rebounds": 11.4,
+      "assists": 8.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player78",
+      "instagram": "player78"
+    }
+  },
+  {
+    "playerId": 79,
+    "name": "Mason Taylor",
+    "team": "Celtics",
+    "position": "SF",
+    "height": "7'5\"",
+    "weight": 274,
+    "country": "Australia",
+    "careerStats": {
+      "points": 15.0,
+      "rebounds": 3.8,
+      "assists": 8.8
+    },
+    "seasonStats": {
+      "points": 16.0,
+      "rebounds": 4.6,
+      "assists": 5.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player79",
+      "instagram": "player79"
+    }
+  },
+  {
+    "playerId": 80,
+    "name": "Julian Miller",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "6'3\"",
+    "weight": 179,
+    "country": "Spain",
+    "careerStats": {
+      "points": 19.7,
+      "rebounds": 11.0,
+      "assists": 9.1
+    },
+    "seasonStats": {
+      "points": 20.1,
+      "rebounds": 10.4,
+      "assists": 7.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player80",
+      "instagram": "player80"
+    }
+  },
+  {
+    "playerId": 81,
+    "name": "Mason Young",
+    "team": "Lakers",
+    "position": "SF",
+    "height": "6'1\"",
+    "weight": 235,
+    "country": "France",
+    "careerStats": {
+      "points": 9.6,
+      "rebounds": 5.7,
+      "assists": 6.6
+    },
+    "seasonStats": {
+      "points": 15.4,
+      "rebounds": 3.3,
+      "assists": 6.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player81",
+      "instagram": "player81"
+    }
+  },
+  {
+    "playerId": 82,
+    "name": "Elijah Scott",
+    "team": "Bucks",
+    "position": "SF",
+    "height": "6'9\"",
+    "weight": 239,
+    "country": "France",
+    "careerStats": {
+      "points": 20.0,
+      "rebounds": 5.6,
+      "assists": 3.3
+    },
+    "seasonStats": {
+      "points": 26.0,
+      "rebounds": 7.8,
+      "assists": 9.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player82",
+      "instagram": "player82"
+    }
+  },
+  {
+    "playerId": 83,
+    "name": "Isaiah Thompson",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'5\"",
+    "weight": 267,
+    "country": "Australia",
+    "careerStats": {
+      "points": 22.0,
+      "rebounds": 10.6,
+      "assists": 3.7
+    },
+    "seasonStats": {
+      "points": 24.1,
+      "rebounds": 8.2,
+      "assists": 7.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player83",
+      "instagram": "player83"
+    }
+  },
+  {
+    "playerId": 84,
+    "name": "Logan Taylor",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "6'2\"",
+    "weight": 247,
+    "country": "Canada",
+    "careerStats": {
+      "points": 16.9,
+      "rebounds": 3.3,
+      "assists": 8.0
+    },
+    "seasonStats": {
+      "points": 27.5,
+      "rebounds": 3.2,
+      "assists": 4.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player84",
+      "instagram": "player84"
+    }
+  },
+  {
+    "playerId": 85,
+    "name": "James Moore",
+    "team": "Heat",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 269,
+    "country": "Spain",
+    "careerStats": {
+      "points": 27.6,
+      "rebounds": 3.0,
+      "assists": 7.5
+    },
+    "seasonStats": {
+      "points": 5.0,
+      "rebounds": 13.0,
+      "assists": 7.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player85",
+      "instagram": "player85"
+    }
+  },
+  {
+    "playerId": 86,
+    "name": "Noah White",
+    "team": "Lakers",
+    "position": "SG",
+    "height": "7'0\"",
+    "weight": 244,
+    "country": "Australia",
+    "careerStats": {
+      "points": 14.2,
+      "rebounds": 11.3,
+      "assists": 2.8
+    },
+    "seasonStats": {
+      "points": 25.7,
+      "rebounds": 7.5,
+      "assists": 5.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player86",
+      "instagram": "player86"
+    }
+  },
+  {
+    "playerId": 87,
+    "name": "Ethan White",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "6'3\"",
+    "weight": 178,
+    "country": "Spain",
+    "careerStats": {
+      "points": 27.4,
+      "rebounds": 9.1,
+      "assists": 4.2
+    },
+    "seasonStats": {
+      "points": 20.8,
+      "rebounds": 12.3,
+      "assists": 7.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player87",
+      "instagram": "player87"
+    }
+  },
+  {
+    "playerId": 88,
+    "name": "Mason Green",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'3\"",
+    "weight": 274,
+    "country": "Australia",
+    "careerStats": {
+      "points": 17.9,
+      "rebounds": 8.0,
+      "assists": 3.2
+    },
+    "seasonStats": {
+      "points": 20.5,
+      "rebounds": 8.8,
+      "assists": 3.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player88",
+      "instagram": "player88"
+    }
+  },
+  {
+    "playerId": 89,
+    "name": "Zion Young",
+    "team": "Bucks",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 210,
+    "country": "Canada",
+    "careerStats": {
+      "points": 24.8,
+      "rebounds": 10.8,
+      "assists": 9.3
+    },
+    "seasonStats": {
+      "points": 26.1,
+      "rebounds": 2.4,
+      "assists": 1.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player89",
+      "instagram": "player89"
+    }
+  },
+  {
+    "playerId": 90,
+    "name": "Owen Harris",
+    "team": "Celtics",
+    "position": "PG",
+    "height": "7'0\"",
+    "weight": 221,
+    "country": "Spain",
+    "careerStats": {
+      "points": 27.6,
+      "rebounds": 2.3,
+      "assists": 4.5
+    },
+    "seasonStats": {
+      "points": 21.1,
+      "rebounds": 4.4,
+      "assists": 3.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player90",
+      "instagram": "player90"
+    }
+  },
+  {
+    "playerId": 91,
+    "name": "Owen Scott",
+    "team": "Nuggets",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 252,
+    "country": "Spain",
+    "careerStats": {
+      "points": 5.7,
+      "rebounds": 10.8,
+      "assists": 6.4
+    },
+    "seasonStats": {
+      "points": 16.4,
+      "rebounds": 13.6,
+      "assists": 3.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player91",
+      "instagram": "player91"
+    }
+  },
+  {
+    "playerId": 92,
+    "name": "Liam Hill",
+    "team": "Lakers",
+    "position": "SF",
+    "height": "6'9\"",
+    "weight": 233,
+    "country": "Canada",
+    "careerStats": {
+      "points": 12.5,
+      "rebounds": 11.8,
+      "assists": 4.6
+    },
+    "seasonStats": {
+      "points": 10.1,
+      "rebounds": 5.5,
+      "assists": 5.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player92",
+      "instagram": "player92"
+    }
+  },
+  {
+    "playerId": 93,
+    "name": "Logan Thompson",
+    "team": "Celtics",
+    "position": "C",
+    "height": "6'7\"",
+    "weight": 204,
+    "country": "France",
+    "careerStats": {
+      "points": 9.8,
+      "rebounds": 10.3,
+      "assists": 9.6
+    },
+    "seasonStats": {
+      "points": 19.5,
+      "rebounds": 13.0,
+      "assists": 4.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player93",
+      "instagram": "player93"
+    }
+  },
+  {
+    "playerId": 94,
+    "name": "Caleb Miller",
+    "team": "Heat",
+    "position": "SF",
+    "height": "6'10\"",
+    "weight": 232,
+    "country": "USA",
+    "careerStats": {
+      "points": 24.9,
+      "rebounds": 7.6,
+      "assists": 8.5
+    },
+    "seasonStats": {
+      "points": 9.3,
+      "rebounds": 12.9,
+      "assists": 6.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player94",
+      "instagram": "player94"
+    }
+  },
+  {
+    "playerId": 95,
+    "name": "Cameron Harris",
+    "team": "Warriors",
+    "position": "SG",
+    "height": "6'9\"",
+    "weight": 184,
+    "country": "France",
+    "careerStats": {
+      "points": 11.2,
+      "rebounds": 4.9,
+      "assists": 3.0
+    },
+    "seasonStats": {
+      "points": 9.3,
+      "rebounds": 13.3,
+      "assists": 4.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player95",
+      "instagram": "player95"
+    }
+  },
+  {
+    "playerId": 96,
+    "name": "James Hill",
+    "team": "Bulls",
+    "position": "PF",
+    "height": "6'8\"",
+    "weight": 213,
+    "country": "USA",
+    "careerStats": {
+      "points": 6.2,
+      "rebounds": 3.6,
+      "assists": 7.8
+    },
+    "seasonStats": {
+      "points": 20.1,
+      "rebounds": 8.6,
+      "assists": 8.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player96",
+      "instagram": "player96"
+    }
+  },
+  {
+    "playerId": 97,
+    "name": "Jalen White",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'1\"",
+    "weight": 190,
+    "country": "France",
+    "careerStats": {
+      "points": 25.8,
+      "rebounds": 5.1,
+      "assists": 6.3
+    },
+    "seasonStats": {
+      "points": 21.0,
+      "rebounds": 7.4,
+      "assists": 7.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player97",
+      "instagram": "player97"
+    }
+  },
+  {
+    "playerId": 98,
+    "name": "Kai Green",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'11\"",
+    "weight": 238,
+    "country": "Spain",
+    "careerStats": {
+      "points": 25.5,
+      "rebounds": 4.6,
+      "assists": 1.5
+    },
+    "seasonStats": {
+      "points": 10.0,
+      "rebounds": 4.5,
+      "assists": 9.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player98",
+      "instagram": "player98"
+    }
+  },
+  {
+    "playerId": 99,
+    "name": "Caleb Scott",
+    "team": "Bucks",
+    "position": "PF",
+    "height": "6'0\"",
+    "weight": 263,
+    "country": "USA",
+    "careerStats": {
+      "points": 8.2,
+      "rebounds": 7.1,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 10.8,
+      "rebounds": 13.6,
+      "assists": 4.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player99",
+      "instagram": "player99"
+    }
+  },
+  {
+    "playerId": 100,
+    "name": "Ethan Young",
+    "team": "Lakers",
+    "position": "C",
+    "height": "6'9\"",
+    "weight": 224,
+    "country": "France",
+    "careerStats": {
+      "points": 19.5,
+      "rebounds": 2.6,
+      "assists": 8.8
+    },
+    "seasonStats": {
+      "points": 8.9,
+      "rebounds": 8.1,
+      "assists": 8.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player100",
+      "instagram": "player100"
+    }
+  },
+  {
+    "playerId": 101,
+    "name": "Tyrese Harris",
+    "team": "Bulls",
+    "position": "SG",
+    "height": "6'4\"",
+    "weight": 185,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 12.2,
+      "rebounds": 8.1,
+      "assists": 7.2
+    },
+    "seasonStats": {
+      "points": 7.3,
+      "rebounds": 10.4,
+      "assists": 10.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player101",
+      "instagram": "player101"
+    }
+  },
+  {
+    "playerId": 102,
+    "name": "Caleb Green",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "7'6\"",
+    "weight": 271,
+    "country": "Spain",
+    "careerStats": {
+      "points": 17.5,
+      "rebounds": 4.0,
+      "assists": 8.4
+    },
+    "seasonStats": {
+      "points": 15.1,
+      "rebounds": 4.6,
+      "assists": 1.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player102",
+      "instagram": "player102"
+    }
+  },
+  {
+    "playerId": 103,
+    "name": "Kai Martin",
+    "team": "Knicks",
+    "position": "C",
+    "height": "6'8\"",
+    "weight": 198,
+    "country": "Australia",
+    "careerStats": {
+      "points": 11.6,
+      "rebounds": 11.6,
+      "assists": 8.7
+    },
+    "seasonStats": {
+      "points": 13.8,
+      "rebounds": 12.4,
+      "assists": 3.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player103",
+      "instagram": "player103"
+    }
+  },
+  {
+    "playerId": 104,
+    "name": "Kai Thompson",
+    "team": "Bucks",
+    "position": "SG",
+    "height": "6'7\"",
+    "weight": 199,
+    "country": "Spain",
+    "careerStats": {
+      "points": 6.3,
+      "rebounds": 2.8,
+      "assists": 6.9
+    },
+    "seasonStats": {
+      "points": 8.9,
+      "rebounds": 6.9,
+      "assists": 6.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player104",
+      "instagram": "player104"
+    }
+  },
+  {
+    "playerId": 105,
+    "name": "Aiden Wilson",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'11\"",
+    "weight": 175,
+    "country": "USA",
+    "careerStats": {
+      "points": 25.5,
+      "rebounds": 10.5,
+      "assists": 4.1
+    },
+    "seasonStats": {
+      "points": 8.9,
+      "rebounds": 8.6,
+      "assists": 6.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player105",
+      "instagram": "player105"
+    }
+  },
+  {
+    "playerId": 106,
+    "name": "Aiden Harris",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'7\"",
+    "weight": 250,
+    "country": "USA",
+    "careerStats": {
+      "points": 12.2,
+      "rebounds": 6.4,
+      "assists": 2.3
+    },
+    "seasonStats": {
+      "points": 10.8,
+      "rebounds": 10.2,
+      "assists": 3.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player106",
+      "instagram": "player106"
+    }
+  },
+  {
+    "playerId": 107,
+    "name": "Julian Martin",
+    "team": "Celtics",
+    "position": "PF",
+    "height": "7'4\"",
+    "weight": 262,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 26.4,
+      "rebounds": 10.3,
+      "assists": 4.3
+    },
+    "seasonStats": {
+      "points": 9.3,
+      "rebounds": 9.2,
+      "assists": 10.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player107",
+      "instagram": "player107"
+    }
+  },
+  {
+    "playerId": 108,
+    "name": "Darius Wilson",
+    "team": "Celtics",
+    "position": "SF",
+    "height": "6'2\"",
+    "weight": 197,
+    "country": "USA",
+    "careerStats": {
+      "points": 25.5,
+      "rebounds": 9.4,
+      "assists": 5.3
+    },
+    "seasonStats": {
+      "points": 23.5,
+      "rebounds": 8.9,
+      "assists": 1.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player108",
+      "instagram": "player108"
+    }
+  },
+  {
+    "playerId": 109,
+    "name": "Tyrese Smith",
+    "team": "Bulls",
+    "position": "SG",
+    "height": "7'5\"",
+    "weight": 189,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 16.1,
+      "rebounds": 2.6,
+      "assists": 9.4
+    },
+    "seasonStats": {
+      "points": 24.3,
+      "rebounds": 11.4,
+      "assists": 3.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player109",
+      "instagram": "player109"
+    }
+  },
+  {
+    "playerId": 110,
+    "name": "Elijah Brown",
+    "team": "Nuggets",
+    "position": "SG",
+    "height": "7'10\"",
+    "weight": 226,
+    "country": "Australia",
+    "careerStats": {
+      "points": 26.9,
+      "rebounds": 2.0,
+      "assists": 8.8
+    },
+    "seasonStats": {
+      "points": 7.3,
+      "rebounds": 11.0,
+      "assists": 5.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player110",
+      "instagram": "player110"
+    }
+  },
+  {
+    "playerId": 111,
+    "name": "Julian Martin",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'9\"",
+    "weight": 211,
+    "country": "USA",
+    "careerStats": {
+      "points": 25.2,
+      "rebounds": 6.4,
+      "assists": 1.1
+    },
+    "seasonStats": {
+      "points": 19.2,
+      "rebounds": 9.0,
+      "assists": 1.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player111",
+      "instagram": "player111"
+    }
+  },
+  {
+    "playerId": 112,
+    "name": "Ethan Scott",
+    "team": "Bulls",
+    "position": "PG",
+    "height": "6'10\"",
+    "weight": 178,
+    "country": "Australia",
+    "careerStats": {
+      "points": 15.8,
+      "rebounds": 2.3,
+      "assists": 5.0
+    },
+    "seasonStats": {
+      "points": 21.5,
+      "rebounds": 2.4,
+      "assists": 6.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player112",
+      "instagram": "player112"
+    }
+  },
+  {
+    "playerId": 113,
+    "name": "Tyrese King",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "7'1\"",
+    "weight": 190,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 14.9,
+      "rebounds": 3.3,
+      "assists": 1.5
+    },
+    "seasonStats": {
+      "points": 7.2,
+      "rebounds": 4.1,
+      "assists": 2.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player113",
+      "instagram": "player113"
+    }
+  },
+  {
+    "playerId": 114,
+    "name": "Kai Jackson",
+    "team": "Nuggets",
+    "position": "PG",
+    "height": "7'5\"",
+    "weight": 257,
+    "country": "France",
+    "careerStats": {
+      "points": 7.4,
+      "rebounds": 11.2,
+      "assists": 1.3
+    },
+    "seasonStats": {
+      "points": 11.9,
+      "rebounds": 9.5,
+      "assists": 4.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player114",
+      "instagram": "player114"
+    }
+  },
+  {
+    "playerId": 115,
+    "name": "James Smith",
+    "team": "Knicks",
+    "position": "PF",
+    "height": "6'11\"",
+    "weight": 193,
+    "country": "Spain",
+    "careerStats": {
+      "points": 25.7,
+      "rebounds": 4.2,
+      "assists": 5.7
+    },
+    "seasonStats": {
+      "points": 7.0,
+      "rebounds": 6.4,
+      "assists": 2.7
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player115",
+      "instagram": "player115"
+    }
+  },
+  {
+    "playerId": 116,
+    "name": "Isaiah Johnson",
+    "team": "Lakers",
+    "position": "C",
+    "height": "7'2\"",
+    "weight": 189,
+    "country": "Canada",
+    "careerStats": {
+      "points": 5.5,
+      "rebounds": 7.5,
+      "assists": 6.8
+    },
+    "seasonStats": {
+      "points": 19.8,
+      "rebounds": 7.2,
+      "assists": 2.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player116",
+      "instagram": "player116"
+    }
+  },
+  {
+    "playerId": 117,
+    "name": "Noah Young",
+    "team": "Bucks",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 258,
+    "country": "Canada",
+    "careerStats": {
+      "points": 5.4,
+      "rebounds": 5.5,
+      "assists": 6.2
+    },
+    "seasonStats": {
+      "points": 19.0,
+      "rebounds": 13.3,
+      "assists": 7.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player117",
+      "instagram": "player117"
+    }
+  },
+  {
+    "playerId": 118,
+    "name": "Liam King",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "6'4\"",
+    "weight": 203,
+    "country": "France",
+    "careerStats": {
+      "points": 16.4,
+      "rebounds": 4.3,
+      "assists": 2.5
+    },
+    "seasonStats": {
+      "points": 13.9,
+      "rebounds": 7.3,
+      "assists": 6.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player118",
+      "instagram": "player118"
+    }
+  },
+  {
+    "playerId": 119,
+    "name": "Lucas Smith",
+    "team": "Celtics",
+    "position": "C",
+    "height": "7'3\"",
+    "weight": 280,
+    "country": "Canada",
+    "careerStats": {
+      "points": 5.9,
+      "rebounds": 7.4,
+      "assists": 5.4
+    },
+    "seasonStats": {
+      "points": 6.6,
+      "rebounds": 2.9,
+      "assists": 9.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player119",
+      "instagram": "player119"
+    }
+  },
+  {
+    "playerId": 120,
+    "name": "Elijah White",
+    "team": "Celtics",
+    "position": "SG",
+    "height": "6'8\"",
+    "weight": 248,
+    "country": "Canada",
+    "careerStats": {
+      "points": 17.3,
+      "rebounds": 4.3,
+      "assists": 1.1
+    },
+    "seasonStats": {
+      "points": 8.6,
+      "rebounds": 13.8,
+      "assists": 10.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player120",
+      "instagram": "player120"
+    }
+  },
+  {
+    "playerId": 121,
+    "name": "Lucas Jackson",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "7'3\"",
+    "weight": 181,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 5.9,
+      "rebounds": 2.1,
+      "assists": 4.7
+    },
+    "seasonStats": {
+      "points": 28.3,
+      "rebounds": 10.5,
+      "assists": 2.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player121",
+      "instagram": "player121"
+    }
+  },
+  {
+    "playerId": 122,
+    "name": "Isaiah Thompson",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "6'1\"",
+    "weight": 198,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 10.0,
+      "rebounds": 7.3,
+      "assists": 9.0
+    },
+    "seasonStats": {
+      "points": 12.8,
+      "rebounds": 11.2,
+      "assists": 2.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player122",
+      "instagram": "player122"
+    }
+  },
+  {
+    "playerId": 123,
+    "name": "Mason Jackson",
+    "team": "Bucks",
+    "position": "SG",
+    "height": "6'9\"",
+    "weight": 222,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 23.3,
+      "rebounds": 7.0,
+      "assists": 1.8
+    },
+    "seasonStats": {
+      "points": 25.6,
+      "rebounds": 8.7,
+      "assists": 9.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player123",
+      "instagram": "player123"
+    }
+  },
+  {
+    "playerId": 124,
+    "name": "Kai Green",
+    "team": "Heat",
+    "position": "C",
+    "height": "7'10\"",
+    "weight": 176,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 7.5,
+      "rebounds": 2.3,
+      "assists": 4.4
+    },
+    "seasonStats": {
+      "points": 19.6,
+      "rebounds": 5.4,
+      "assists": 4.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player124",
+      "instagram": "player124"
+    }
+  },
+  {
+    "playerId": 125,
+    "name": "Owen Moore",
+    "team": "Knicks",
+    "position": "SF",
+    "height": "7'4\"",
+    "weight": 279,
+    "country": "Spain",
+    "careerStats": {
+      "points": 23.0,
+      "rebounds": 7.3,
+      "assists": 7.3
+    },
+    "seasonStats": {
+      "points": 9.7,
+      "rebounds": 4.6,
+      "assists": 2.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player125",
+      "instagram": "player125"
+    }
+  },
+  {
+    "playerId": 126,
+    "name": "Jalen Martin",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 274,
+    "country": "USA",
+    "careerStats": {
+      "points": 10.1,
+      "rebounds": 9.2,
+      "assists": 4.0
+    },
+    "seasonStats": {
+      "points": 24.5,
+      "rebounds": 2.8,
+      "assists": 6.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player126",
+      "instagram": "player126"
+    }
+  },
+  {
+    "playerId": 127,
+    "name": "Elijah Scott",
+    "team": "Nuggets",
+    "position": "PF",
+    "height": "7'7\"",
+    "weight": 254,
+    "country": "Australia",
+    "careerStats": {
+      "points": 27.6,
+      "rebounds": 7.2,
+      "assists": 3.9
+    },
+    "seasonStats": {
+      "points": 10.3,
+      "rebounds": 14.0,
+      "assists": 3.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player127",
+      "instagram": "player127"
+    }
+  },
+  {
+    "playerId": 128,
+    "name": "Aiden Thomas",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "6'2\"",
+    "weight": 243,
+    "country": "Spain",
+    "careerStats": {
+      "points": 27.5,
+      "rebounds": 8.6,
+      "assists": 4.8
+    },
+    "seasonStats": {
+      "points": 10.5,
+      "rebounds": 10.4,
+      "assists": 8.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player128",
+      "instagram": "player128"
+    }
+  },
+  {
+    "playerId": 129,
+    "name": "Liam King",
+    "team": "Bulls",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 250,
+    "country": "France",
+    "careerStats": {
+      "points": 11.0,
+      "rebounds": 2.5,
+      "assists": 5.1
+    },
+    "seasonStats": {
+      "points": 13.8,
+      "rebounds": 12.6,
+      "assists": 8.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player129",
+      "instagram": "player129"
+    }
+  },
+  {
+    "playerId": 130,
+    "name": "Darius Taylor",
+    "team": "Warriors",
+    "position": "SF",
+    "height": "6'3\"",
+    "weight": 259,
+    "country": "Australia",
+    "careerStats": {
+      "points": 15.1,
+      "rebounds": 5.3,
+      "assists": 4.3
+    },
+    "seasonStats": {
+      "points": 10.0,
+      "rebounds": 11.1,
+      "assists": 11.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player130",
+      "instagram": "player130"
+    }
+  },
+  {
+    "playerId": 131,
+    "name": "Elijah Brown",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 261,
+    "country": "France",
+    "careerStats": {
+      "points": 19.3,
+      "rebounds": 5.2,
+      "assists": 9.4
+    },
+    "seasonStats": {
+      "points": 27.6,
+      "rebounds": 10.5,
+      "assists": 2.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player131",
+      "instagram": "player131"
+    }
+  },
+  {
+    "playerId": 132,
+    "name": "Owen Green",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'9\"",
+    "weight": 241,
+    "country": "Spain",
+    "careerStats": {
+      "points": 26.1,
+      "rebounds": 7.6,
+      "assists": 5.8
+    },
+    "seasonStats": {
+      "points": 10.6,
+      "rebounds": 6.2,
+      "assists": 5.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player132",
+      "instagram": "player132"
+    }
+  },
+  {
+    "playerId": 133,
+    "name": "Tyrese Smith",
+    "team": "Knicks",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 183,
+    "country": "Canada",
+    "careerStats": {
+      "points": 16.3,
+      "rebounds": 6.6,
+      "assists": 2.0
+    },
+    "seasonStats": {
+      "points": 15.3,
+      "rebounds": 5.5,
+      "assists": 8.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player133",
+      "instagram": "player133"
+    }
+  },
+  {
+    "playerId": 134,
+    "name": "Kai Miller",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "7'10\"",
+    "weight": 193,
+    "country": "USA",
+    "careerStats": {
+      "points": 14.1,
+      "rebounds": 3.6,
+      "assists": 5.1
+    },
+    "seasonStats": {
+      "points": 25.6,
+      "rebounds": 12.0,
+      "assists": 7.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player134",
+      "instagram": "player134"
+    }
+  },
+  {
+    "playerId": 135,
+    "name": "Cameron Scott",
+    "team": "Nuggets",
+    "position": "SG",
+    "height": "6'0\"",
+    "weight": 211,
+    "country": "Australia",
+    "careerStats": {
+      "points": 11.3,
+      "rebounds": 4.8,
+      "assists": 9.7
+    },
+    "seasonStats": {
+      "points": 6.4,
+      "rebounds": 3.6,
+      "assists": 10.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player135",
+      "instagram": "player135"
+    }
+  },
+  {
+    "playerId": 136,
+    "name": "Tyrese Thomas",
+    "team": "Bulls",
+    "position": "PF",
+    "height": "7'4\"",
+    "weight": 277,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 25.3,
+      "rebounds": 10.5,
+      "assists": 4.6
+    },
+    "seasonStats": {
+      "points": 20.3,
+      "rebounds": 5.5,
+      "assists": 3.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player136",
+      "instagram": "player136"
+    }
+  },
+  {
+    "playerId": 137,
+    "name": "Aiden Miller",
+    "team": "Knicks",
+    "position": "PF",
+    "height": "7'2\"",
+    "weight": 178,
+    "country": "France",
+    "careerStats": {
+      "points": 19.2,
+      "rebounds": 8.8,
+      "assists": 1.4
+    },
+    "seasonStats": {
+      "points": 20.3,
+      "rebounds": 11.6,
+      "assists": 5.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player137",
+      "instagram": "player137"
+    }
+  },
+  {
+    "playerId": 138,
+    "name": "Zion Brown",
+    "team": "Knicks",
+    "position": "C",
+    "height": "7'11\"",
+    "weight": 236,
+    "country": "Australia",
+    "careerStats": {
+      "points": 14.9,
+      "rebounds": 11.6,
+      "assists": 6.7
+    },
+    "seasonStats": {
+      "points": 10.7,
+      "rebounds": 9.0,
+      "assists": 10.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player138",
+      "instagram": "player138"
+    }
+  },
+  {
+    "playerId": 139,
+    "name": "Logan Jackson",
+    "team": "Knicks",
+    "position": "PF",
+    "height": "7'8\"",
+    "weight": 225,
+    "country": "Canada",
+    "careerStats": {
+      "points": 8.5,
+      "rebounds": 8.8,
+      "assists": 9.2
+    },
+    "seasonStats": {
+      "points": 5.1,
+      "rebounds": 4.3,
+      "assists": 6.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player139",
+      "instagram": "player139"
+    }
+  },
+  {
+    "playerId": 140,
+    "name": "Logan Wilson",
+    "team": "Bulls",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 237,
+    "country": "France",
+    "careerStats": {
+      "points": 17.9,
+      "rebounds": 11.5,
+      "assists": 9.1
+    },
+    "seasonStats": {
+      "points": 20.2,
+      "rebounds": 9.7,
+      "assists": 10.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player140",
+      "instagram": "player140"
+    }
+  },
+  {
+    "playerId": 141,
+    "name": "Tyrese Green",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "7'2\"",
+    "weight": 211,
+    "country": "France",
+    "careerStats": {
+      "points": 26.8,
+      "rebounds": 7.6,
+      "assists": 9.8
+    },
+    "seasonStats": {
+      "points": 22.8,
+      "rebounds": 6.0,
+      "assists": 10.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player141",
+      "instagram": "player141"
+    }
+  },
+  {
+    "playerId": 142,
+    "name": "James Brown",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "7'0\"",
+    "weight": 187,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 18.1,
+      "rebounds": 6.3,
+      "assists": 1.3
+    },
+    "seasonStats": {
+      "points": 23.3,
+      "rebounds": 10.3,
+      "assists": 3.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player142",
+      "instagram": "player142"
+    }
+  },
+  {
+    "playerId": 143,
+    "name": "Ethan Thompson",
+    "team": "Bulls",
+    "position": "C",
+    "height": "6'7\"",
+    "weight": 280,
+    "country": "Spain",
+    "careerStats": {
+      "points": 14.3,
+      "rebounds": 8.0,
+      "assists": 3.6
+    },
+    "seasonStats": {
+      "points": 25.0,
+      "rebounds": 11.1,
+      "assists": 4.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player143",
+      "instagram": "player143"
+    }
+  },
+  {
+    "playerId": 144,
+    "name": "Zion Thomas",
+    "team": "Bulls",
+    "position": "SF",
+    "height": "7'0\"",
+    "weight": 197,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 5.5,
+      "rebounds": 9.2,
+      "assists": 4.8
+    },
+    "seasonStats": {
+      "points": 10.3,
+      "rebounds": 12.4,
+      "assists": 10.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player144",
+      "instagram": "player144"
+    }
+  },
+  {
+    "playerId": 145,
+    "name": "Owen King",
+    "team": "Nuggets",
+    "position": "C",
+    "height": "7'3\"",
+    "weight": 280,
+    "country": "Australia",
+    "careerStats": {
+      "points": 8.8,
+      "rebounds": 4.0,
+      "assists": 2.3
+    },
+    "seasonStats": {
+      "points": 6.0,
+      "rebounds": 7.0,
+      "assists": 10.4
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player145",
+      "instagram": "player145"
+    }
+  },
+  {
+    "playerId": 146,
+    "name": "Ethan Taylor",
+    "team": "Suns",
+    "position": "PF",
+    "height": "6'11\"",
+    "weight": 232,
+    "country": "Spain",
+    "careerStats": {
+      "points": 6.1,
+      "rebounds": 4.7,
+      "assists": 6.4
+    },
+    "seasonStats": {
+      "points": 10.3,
+      "rebounds": 10.8,
+      "assists": 8.2
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player146",
+      "instagram": "player146"
+    }
+  },
+  {
+    "playerId": 147,
+    "name": "Mason Young",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "7'10\"",
+    "weight": 215,
+    "country": "France",
+    "careerStats": {
+      "points": 25.7,
+      "rebounds": 2.9,
+      "assists": 6.7
+    },
+    "seasonStats": {
+      "points": 29.6,
+      "rebounds": 8.0,
+      "assists": 5.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player147",
+      "instagram": "player147"
+    }
+  },
+  {
+    "playerId": 148,
+    "name": "Elijah Thomas",
+    "team": "Heat",
+    "position": "C",
+    "height": "6'8\"",
+    "weight": 202,
+    "country": "France",
+    "careerStats": {
+      "points": 11.7,
+      "rebounds": 6.2,
+      "assists": 6.6
+    },
+    "seasonStats": {
+      "points": 17.7,
+      "rebounds": 13.3,
+      "assists": 9.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player148",
+      "instagram": "player148"
+    }
+  },
+  {
+    "playerId": 149,
+    "name": "Tyrese Scott",
+    "team": "Bulls",
+    "position": "SG",
+    "height": "6'2\"",
+    "weight": 267,
+    "country": "Spain",
+    "careerStats": {
+      "points": 24.0,
+      "rebounds": 5.8,
+      "assists": 1.3
+    },
+    "seasonStats": {
+      "points": 13.6,
+      "rebounds": 6.5,
+      "assists": 5.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player149",
+      "instagram": "player149"
+    }
+  },
+  {
+    "playerId": 150,
+    "name": "Zion Scott",
+    "team": "Knicks",
+    "position": "C",
+    "height": "6'8\"",
+    "weight": 215,
+    "country": "Canada",
+    "careerStats": {
+      "points": 20.5,
+      "rebounds": 11.4,
+      "assists": 2.0
+    },
+    "seasonStats": {
+      "points": 13.5,
+      "rebounds": 2.5,
+      "assists": 7.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player150",
+      "instagram": "player150"
+    }
+  },
+  {
+    "playerId": 151,
+    "name": "Owen Scott",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'0\"",
+    "weight": 264,
+    "country": "Canada",
+    "careerStats": {
+      "points": 21.6,
+      "rebounds": 3.5,
+      "assists": 9.4
+    },
+    "seasonStats": {
+      "points": 28.6,
+      "rebounds": 4.7,
+      "assists": 2.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player151",
+      "instagram": "player151"
+    }
+  },
+  {
+    "playerId": 152,
+    "name": "Mason Hill",
+    "team": "Knicks",
+    "position": "PF",
+    "height": "7'9\"",
+    "weight": 216,
+    "country": "USA",
+    "careerStats": {
+      "points": 25.0,
+      "rebounds": 8.1,
+      "assists": 4.4
+    },
+    "seasonStats": {
+      "points": 27.2,
+      "rebounds": 12.5,
+      "assists": 7.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player152",
+      "instagram": "player152"
+    }
+  },
+  {
+    "playerId": 153,
+    "name": "James Scott",
+    "team": "Heat",
+    "position": "PF",
+    "height": "7'2\"",
+    "weight": 229,
+    "country": "Spain",
+    "careerStats": {
+      "points": 22.5,
+      "rebounds": 5.2,
+      "assists": 4.3
+    },
+    "seasonStats": {
+      "points": 7.6,
+      "rebounds": 12.1,
+      "assists": 4.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player153",
+      "instagram": "player153"
+    }
+  },
+  {
+    "playerId": 154,
+    "name": "Julian Martin",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "7'2\"",
+    "weight": 195,
+    "country": "France",
+    "careerStats": {
+      "points": 9.2,
+      "rebounds": 8.9,
+      "assists": 8.2
+    },
+    "seasonStats": {
+      "points": 19.3,
+      "rebounds": 9.2,
+      "assists": 1.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player154",
+      "instagram": "player154"
+    }
+  },
+  {
+    "playerId": 155,
+    "name": "Owen Harris",
+    "team": "Bucks",
+    "position": "C",
+    "height": "7'7\"",
+    "weight": 245,
+    "country": "Australia",
+    "careerStats": {
+      "points": 15.1,
+      "rebounds": 4.5,
+      "assists": 2.5
+    },
+    "seasonStats": {
+      "points": 18.5,
+      "rebounds": 13.4,
+      "assists": 8.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player155",
+      "instagram": "player155"
+    }
+  },
+  {
+    "playerId": 156,
+    "name": "James Green",
+    "team": "Bucks",
+    "position": "C",
+    "height": "6'4\"",
+    "weight": 278,
+    "country": "Australia",
+    "careerStats": {
+      "points": 10.1,
+      "rebounds": 9.7,
+      "assists": 2.1
+    },
+    "seasonStats": {
+      "points": 10.1,
+      "rebounds": 2.3,
+      "assists": 8.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player156",
+      "instagram": "player156"
+    }
+  },
+  {
+    "playerId": 157,
+    "name": "Mason Smith",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "7'3\"",
+    "weight": 208,
+    "country": "France",
+    "careerStats": {
+      "points": 14.2,
+      "rebounds": 6.2,
+      "assists": 6.4
+    },
+    "seasonStats": {
+      "points": 28.3,
+      "rebounds": 10.3,
+      "assists": 8.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player157",
+      "instagram": "player157"
+    }
+  },
+  {
+    "playerId": 158,
+    "name": "Julian Jackson",
+    "team": "Mavericks",
+    "position": "PG",
+    "height": "7'10\"",
+    "weight": 190,
+    "country": "Spain",
+    "careerStats": {
+      "points": 24.8,
+      "rebounds": 10.6,
+      "assists": 5.6
+    },
+    "seasonStats": {
+      "points": 6.4,
+      "rebounds": 3.2,
+      "assists": 7.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player158",
+      "instagram": "player158"
+    }
+  },
+  {
+    "playerId": 159,
+    "name": "Aiden White",
+    "team": "Knicks",
+    "position": "SG",
+    "height": "6'1\"",
+    "weight": 248,
+    "country": "Spain",
+    "careerStats": {
+      "points": 5.9,
+      "rebounds": 7.7,
+      "assists": 1.2
+    },
+    "seasonStats": {
+      "points": 21.9,
+      "rebounds": 6.6,
+      "assists": 9.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player159",
+      "instagram": "player159"
+    }
+  },
+  {
+    "playerId": 160,
+    "name": "Zion Thomas",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'10\"",
+    "weight": 211,
+    "country": "USA",
+    "careerStats": {
+      "points": 26.8,
+      "rebounds": 8.9,
+      "assists": 2.3
+    },
+    "seasonStats": {
+      "points": 20.1,
+      "rebounds": 9.2,
+      "assists": 3.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player160",
+      "instagram": "player160"
+    }
+  },
+  {
+    "playerId": 161,
+    "name": "Mason Anderson",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "6'4\"",
+    "weight": 276,
+    "country": "Australia",
+    "careerStats": {
+      "points": 18.2,
+      "rebounds": 11.1,
+      "assists": 3.8
+    },
+    "seasonStats": {
+      "points": 15.7,
+      "rebounds": 4.3,
+      "assists": 3.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player161",
+      "instagram": "player161"
+    }
+  },
+  {
+    "playerId": 162,
+    "name": "Isaiah Anderson",
+    "team": "Lakers",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 186,
+    "country": "Australia",
+    "careerStats": {
+      "points": 7.4,
+      "rebounds": 7.9,
+      "assists": 9.2
+    },
+    "seasonStats": {
+      "points": 20.8,
+      "rebounds": 4.9,
+      "assists": 1.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player162",
+      "instagram": "player162"
+    }
+  },
+  {
+    "playerId": 163,
+    "name": "Logan Thompson",
+    "team": "Nuggets",
+    "position": "SF",
+    "height": "6'0\"",
+    "weight": 263,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 25.5,
+      "rebounds": 3.8,
+      "assists": 5.4
+    },
+    "seasonStats": {
+      "points": 6.1,
+      "rebounds": 7.2,
+      "assists": 1.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player163",
+      "instagram": "player163"
+    }
+  },
+  {
+    "playerId": 164,
+    "name": "Isaiah Brown",
+    "team": "Warriors",
+    "position": "PF",
+    "height": "6'6\"",
+    "weight": 225,
+    "country": "Canada",
+    "careerStats": {
+      "points": 6.3,
+      "rebounds": 6.7,
+      "assists": 5.2
+    },
+    "seasonStats": {
+      "points": 18.2,
+      "rebounds": 9.5,
+      "assists": 9.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player164",
+      "instagram": "player164"
+    }
+  },
+  {
+    "playerId": 165,
+    "name": "Zion Anderson",
+    "team": "Warriors",
+    "position": "SF",
+    "height": "7'10\"",
+    "weight": 274,
+    "country": "USA",
+    "careerStats": {
+      "points": 27.5,
+      "rebounds": 3.0,
+      "assists": 1.0
+    },
+    "seasonStats": {
+      "points": 6.2,
+      "rebounds": 4.8,
+      "assists": 6.2
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player165",
+      "instagram": "player165"
+    }
+  },
+  {
+    "playerId": 166,
+    "name": "Ethan Harris",
+    "team": "Suns",
+    "position": "SF",
+    "height": "7'2\"",
+    "weight": 190,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 5.9,
+      "rebounds": 11.3,
+      "assists": 8.3
+    },
+    "seasonStats": {
+      "points": 7.3,
+      "rebounds": 8.5,
+      "assists": 2.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player166",
+      "instagram": "player166"
+    }
+  },
+  {
+    "playerId": 167,
+    "name": "Jayden Green",
+    "team": "Mavericks",
+    "position": "PG",
+    "height": "6'5\"",
+    "weight": 236,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 9.0,
+      "rebounds": 3.6,
+      "assists": 7.9
+    },
+    "seasonStats": {
+      "points": 25.8,
+      "rebounds": 4.6,
+      "assists": 8.7
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player167",
+      "instagram": "player167"
+    }
+  },
+  {
+    "playerId": 168,
+    "name": "Logan Scott",
+    "team": "Nuggets",
+    "position": "SF",
+    "height": "6'3\"",
+    "weight": 228,
+    "country": "USA",
+    "careerStats": {
+      "points": 15.1,
+      "rebounds": 11.9,
+      "assists": 1.2
+    },
+    "seasonStats": {
+      "points": 23.8,
+      "rebounds": 3.6,
+      "assists": 5.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player168",
+      "instagram": "player168"
+    }
+  },
+  {
+    "playerId": 169,
+    "name": "Jalen Brown",
+    "team": "Celtics",
+    "position": "C",
+    "height": "7'9\"",
+    "weight": 275,
+    "country": "USA",
+    "careerStats": {
+      "points": 7.7,
+      "rebounds": 3.2,
+      "assists": 3.0
+    },
+    "seasonStats": {
+      "points": 22.4,
+      "rebounds": 13.6,
+      "assists": 9.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player169",
+      "instagram": "player169"
+    }
+  },
+  {
+    "playerId": 170,
+    "name": "Julian King",
+    "team": "Heat",
+    "position": "PG",
+    "height": "7'4\"",
+    "weight": 214,
+    "country": "Canada",
+    "careerStats": {
+      "points": 18.9,
+      "rebounds": 11.4,
+      "assists": 8.5
+    },
+    "seasonStats": {
+      "points": 25.4,
+      "rebounds": 11.8,
+      "assists": 2.3
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player170",
+      "instagram": "player170"
+    }
+  },
+  {
+    "playerId": 171,
+    "name": "James Martin",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "7'1\"",
+    "weight": 207,
+    "country": "Australia",
+    "careerStats": {
+      "points": 9.4,
+      "rebounds": 12.0,
+      "assists": 5.2
+    },
+    "seasonStats": {
+      "points": 26.2,
+      "rebounds": 7.3,
+      "assists": 8.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player171",
+      "instagram": "player171"
+    }
+  },
+  {
+    "playerId": 172,
+    "name": "Noah Thompson",
+    "team": "Mavericks",
+    "position": "C",
+    "height": "7'6\"",
+    "weight": 185,
+    "country": "Spain",
+    "careerStats": {
+      "points": 15.2,
+      "rebounds": 9.7,
+      "assists": 5.0
+    },
+    "seasonStats": {
+      "points": 11.1,
+      "rebounds": 9.0,
+      "assists": 10.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player172",
+      "instagram": "player172"
+    }
+  },
+  {
+    "playerId": 173,
+    "name": "Kai Taylor",
+    "team": "Lakers",
+    "position": "C",
+    "height": "6'11\"",
+    "weight": 232,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 6.9,
+      "rebounds": 3.8,
+      "assists": 3.0
+    },
+    "seasonStats": {
+      "points": 13.3,
+      "rebounds": 14.0,
+      "assists": 5.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player173",
+      "instagram": "player173"
+    }
+  },
+  {
+    "playerId": 174,
+    "name": "Owen King",
+    "team": "Heat",
+    "position": "PF",
+    "height": "6'7\"",
+    "weight": 192,
+    "country": "USA",
+    "careerStats": {
+      "points": 20.9,
+      "rebounds": 8.2,
+      "assists": 3.6
+    },
+    "seasonStats": {
+      "points": 5.9,
+      "rebounds": 2.1,
+      "assists": 5.9
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player174",
+      "instagram": "player174"
+    }
+  },
+  {
+    "playerId": 175,
+    "name": "Kai King",
+    "team": "Lakers",
+    "position": "PG",
+    "height": "7'6\"",
+    "weight": 215,
+    "country": "Spain",
+    "careerStats": {
+      "points": 6.3,
+      "rebounds": 5.6,
+      "assists": 6.1
+    },
+    "seasonStats": {
+      "points": 28.7,
+      "rebounds": 11.9,
+      "assists": 1.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player175",
+      "instagram": "player175"
+    }
+  },
+  {
+    "playerId": 176,
+    "name": "Tyrese Anderson",
+    "team": "Lakers",
+    "position": "SG",
+    "height": "7'5\"",
+    "weight": 208,
+    "country": "Canada",
+    "careerStats": {
+      "points": 7.3,
+      "rebounds": 10.2,
+      "assists": 2.3
+    },
+    "seasonStats": {
+      "points": 5.9,
+      "rebounds": 10.0,
+      "assists": 6.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player176",
+      "instagram": "player176"
+    }
+  },
+  {
+    "playerId": 177,
+    "name": "Liam Martin",
+    "team": "Celtics",
+    "position": "PG",
+    "height": "6'8\"",
+    "weight": 192,
+    "country": "Australia",
+    "careerStats": {
+      "points": 13.9,
+      "rebounds": 2.8,
+      "assists": 7.5
+    },
+    "seasonStats": {
+      "points": 24.3,
+      "rebounds": 5.9,
+      "assists": 7.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player177",
+      "instagram": "player177"
+    }
+  },
+  {
+    "playerId": 178,
+    "name": "Kai Green",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "6'2\"",
+    "weight": 189,
+    "country": "Canada",
+    "careerStats": {
+      "points": 26.2,
+      "rebounds": 11.9,
+      "assists": 1.5
+    },
+    "seasonStats": {
+      "points": 26.2,
+      "rebounds": 8.0,
+      "assists": 10.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player178",
+      "instagram": "player178"
+    }
+  },
+  {
+    "playerId": 179,
+    "name": "Jalen Brown",
+    "team": "Knicks",
+    "position": "SF",
+    "height": "7'3\"",
+    "weight": 261,
+    "country": "USA",
+    "careerStats": {
+      "points": 6.8,
+      "rebounds": 5.8,
+      "assists": 5.8
+    },
+    "seasonStats": {
+      "points": 27.7,
+      "rebounds": 9.4,
+      "assists": 7.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player179",
+      "instagram": "player179"
+    }
+  },
+  {
+    "playerId": 180,
+    "name": "Logan Thompson",
+    "team": "Knicks",
+    "position": "C",
+    "height": "7'11\"",
+    "weight": 178,
+    "country": "Canada",
+    "careerStats": {
+      "points": 9.9,
+      "rebounds": 7.3,
+      "assists": 7.2
+    },
+    "seasonStats": {
+      "points": 23.5,
+      "rebounds": 12.0,
+      "assists": 3.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player180",
+      "instagram": "player180"
+    }
+  },
+  {
+    "playerId": 181,
+    "name": "Jalen Johnson",
+    "team": "Lakers",
+    "position": "PG",
+    "height": "6'10\"",
+    "weight": 192,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 24.4,
+      "rebounds": 6.4,
+      "assists": 1.2
+    },
+    "seasonStats": {
+      "points": 6.9,
+      "rebounds": 6.5,
+      "assists": 10.7
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player181",
+      "instagram": "player181"
+    }
+  },
+  {
+    "playerId": 182,
+    "name": "Tyrese Anderson",
+    "team": "Lakers",
+    "position": "PF",
+    "height": "7'10\"",
+    "weight": 188,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 25.7,
+      "rebounds": 10.6,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 22.5,
+      "rebounds": 4.9,
+      "assists": 2.8
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player182",
+      "instagram": "player182"
+    }
+  },
+  {
+    "playerId": 183,
+    "name": "Mason Brown",
+    "team": "Warriors",
+    "position": "SG",
+    "height": "7'11\"",
+    "weight": 181,
+    "country": "Canada",
+    "careerStats": {
+      "points": 17.3,
+      "rebounds": 5.5,
+      "assists": 7.9
+    },
+    "seasonStats": {
+      "points": 16.8,
+      "rebounds": 7.0,
+      "assists": 9.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player183",
+      "instagram": "player183"
+    }
+  },
+  {
+    "playerId": 184,
+    "name": "James Brown",
+    "team": "Nuggets",
+    "position": "PG",
+    "height": "7'2\"",
+    "weight": 202,
+    "country": "Australia",
+    "careerStats": {
+      "points": 14.0,
+      "rebounds": 6.9,
+      "assists": 8.6
+    },
+    "seasonStats": {
+      "points": 11.7,
+      "rebounds": 4.6,
+      "assists": 2.3
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player184",
+      "instagram": "player184"
+    }
+  },
+  {
+    "playerId": 185,
+    "name": "Julian King",
+    "team": "Heat",
+    "position": "C",
+    "height": "6'6\"",
+    "weight": 245,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 25.9,
+      "rebounds": 12.0,
+      "assists": 7.6
+    },
+    "seasonStats": {
+      "points": 13.0,
+      "rebounds": 8.8,
+      "assists": 7.6
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player185",
+      "instagram": "player185"
+    }
+  },
+  {
+    "playerId": 186,
+    "name": "Liam Hill",
+    "team": "Lakers",
+    "position": "SG",
+    "height": "7'1\"",
+    "weight": 227,
+    "country": "Spain",
+    "careerStats": {
+      "points": 20.0,
+      "rebounds": 4.3,
+      "assists": 1.7
+    },
+    "seasonStats": {
+      "points": 11.1,
+      "rebounds": 10.8,
+      "assists": 7.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player186",
+      "instagram": "player186"
+    }
+  },
+  {
+    "playerId": 187,
+    "name": "Liam Green",
+    "team": "Heat",
+    "position": "C",
+    "height": "7'2\"",
+    "weight": 192,
+    "country": "France",
+    "careerStats": {
+      "points": 12.8,
+      "rebounds": 10.9,
+      "assists": 2.6
+    },
+    "seasonStats": {
+      "points": 13.1,
+      "rebounds": 8.3,
+      "assists": 5.9
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player187",
+      "instagram": "player187"
+    }
+  },
+  {
+    "playerId": 188,
+    "name": "Logan King",
+    "team": "Warriors",
+    "position": "PG",
+    "height": "6'5\"",
+    "weight": 268,
+    "country": "Spain",
+    "careerStats": {
+      "points": 5.6,
+      "rebounds": 11.3,
+      "assists": 9.0
+    },
+    "seasonStats": {
+      "points": 8.0,
+      "rebounds": 14.0,
+      "assists": 3.7
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player188",
+      "instagram": "player188"
+    }
+  },
+  {
+    "playerId": 189,
+    "name": "Jayden Jackson",
+    "team": "Suns",
+    "position": "C",
+    "height": "7'4\"",
+    "weight": 198,
+    "country": "USA",
+    "careerStats": {
+      "points": 24.1,
+      "rebounds": 11.9,
+      "assists": 5.1
+    },
+    "seasonStats": {
+      "points": 29.4,
+      "rebounds": 2.8,
+      "assists": 5.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player189",
+      "instagram": "player189"
+    }
+  },
+  {
+    "playerId": 190,
+    "name": "Darius Thomas",
+    "team": "Heat",
+    "position": "PF",
+    "height": "7'4\"",
+    "weight": 215,
+    "country": "Australia",
+    "careerStats": {
+      "points": 20.6,
+      "rebounds": 2.3,
+      "assists": 4.6
+    },
+    "seasonStats": {
+      "points": 9.1,
+      "rebounds": 6.8,
+      "assists": 7.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player190",
+      "instagram": "player190"
+    }
+  },
+  {
+    "playerId": 191,
+    "name": "Logan Hill",
+    "team": "Nuggets",
+    "position": "SF",
+    "height": "7'3\"",
+    "weight": 219,
+    "country": "USA",
+    "careerStats": {
+      "points": 19.8,
+      "rebounds": 6.7,
+      "assists": 9.8
+    },
+    "seasonStats": {
+      "points": 26.2,
+      "rebounds": 6.8,
+      "assists": 11.0
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player191",
+      "instagram": "player191"
+    }
+  },
+  {
+    "playerId": 192,
+    "name": "Jalen Johnson",
+    "team": "Celtics",
+    "position": "SF",
+    "height": "6'9\"",
+    "weight": 225,
+    "country": "USA",
+    "careerStats": {
+      "points": 7.3,
+      "rebounds": 8.9,
+      "assists": 6.3
+    },
+    "seasonStats": {
+      "points": 19.8,
+      "rebounds": 4.0,
+      "assists": 2.6
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player192",
+      "instagram": "player192"
+    }
+  },
+  {
+    "playerId": 193,
+    "name": "Owen White",
+    "team": "Bulls",
+    "position": "SF",
+    "height": "7'11\"",
+    "weight": 280,
+    "country": "France",
+    "careerStats": {
+      "points": 27.4,
+      "rebounds": 5.0,
+      "assists": 8.2
+    },
+    "seasonStats": {
+      "points": 16.9,
+      "rebounds": 3.3,
+      "assists": 2.4
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player193",
+      "instagram": "player193"
+    }
+  },
+  {
+    "playerId": 194,
+    "name": "Caleb Thomas",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "7'3\"",
+    "weight": 257,
+    "country": "Australia",
+    "careerStats": {
+      "points": 8.0,
+      "rebounds": 4.7,
+      "assists": 1.6
+    },
+    "seasonStats": {
+      "points": 12.0,
+      "rebounds": 2.5,
+      "assists": 6.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player194",
+      "instagram": "player194"
+    }
+  },
+  {
+    "playerId": 195,
+    "name": "Cameron Thompson",
+    "team": "Mavericks",
+    "position": "SF",
+    "height": "7'6\"",
+    "weight": 252,
+    "country": "Serbia",
+    "careerStats": {
+      "points": 19.9,
+      "rebounds": 5.9,
+      "assists": 2.6
+    },
+    "seasonStats": {
+      "points": 25.5,
+      "rebounds": 4.1,
+      "assists": 5.5
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player195",
+      "instagram": "player195"
+    }
+  },
+  {
+    "playerId": 196,
+    "name": "Julian Young",
+    "team": "Mavericks",
+    "position": "SG",
+    "height": "6'0\"",
+    "weight": 238,
+    "country": "France",
+    "careerStats": {
+      "points": 9.7,
+      "rebounds": 6.7,
+      "assists": 4.9
+    },
+    "seasonStats": {
+      "points": 21.8,
+      "rebounds": 6.0,
+      "assists": 6.8
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player196",
+      "instagram": "player196"
+    }
+  },
+  {
+    "playerId": 197,
+    "name": "Cameron Green",
+    "team": "Celtics",
+    "position": "SG",
+    "height": "7'2\"",
+    "weight": 181,
+    "country": "Australia",
+    "careerStats": {
+      "points": 20.6,
+      "rebounds": 11.8,
+      "assists": 2.2
+    },
+    "seasonStats": {
+      "points": 29.5,
+      "rebounds": 13.3,
+      "assists": 1.0
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [
+      "Ankle Sprain"
+    ],
+    "socialMedia": {
+      "twitter": "@player197",
+      "instagram": "player197"
+    }
+  },
+  {
+    "playerId": 198,
+    "name": "Julian Thomas",
+    "team": "Lakers",
+    "position": "PG",
+    "height": "7'4\"",
+    "weight": 280,
+    "country": "Australia",
+    "careerStats": {
+      "points": 26.6,
+      "rebounds": 10.8,
+      "assists": 1.4
+    },
+    "seasonStats": {
+      "points": 22.1,
+      "rebounds": 5.9,
+      "assists": 10.1
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player198",
+      "instagram": "player198"
+    }
+  },
+  {
+    "playerId": 199,
+    "name": "Kai Davis",
+    "team": "Warriors",
+    "position": "SF",
+    "height": "6'8\"",
+    "weight": 263,
+    "country": "Canada",
+    "careerStats": {
+      "points": 8.6,
+      "rebounds": 11.8,
+      "assists": 5.5
+    },
+    "seasonStats": {
+      "points": 26.6,
+      "rebounds": 6.9,
+      "assists": 9.1
+    },
+    "achievements": [
+      "All-Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player199",
+      "instagram": "player199"
+    }
+  },
+  {
+    "playerId": 200,
+    "name": "Caleb Jackson",
+    "team": "Nuggets",
+    "position": "PG",
+    "height": "7'2\"",
+    "weight": 265,
+    "country": "USA",
+    "careerStats": {
+      "points": 20.3,
+      "rebounds": 10.3,
+      "assists": 7.3
+    },
+    "seasonStats": {
+      "points": 5.8,
+      "rebounds": 10.9,
+      "assists": 8.5
+    },
+    "achievements": [
+      "Rising Star"
+    ],
+    "injuries": [],
+    "socialMedia": {
+      "twitter": "@player200",
+      "instagram": "player200"
+    }
+  }
+]
